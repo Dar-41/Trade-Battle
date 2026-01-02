@@ -1,0 +1,7 @@
+{
+  "name": "Copy of NiftyNinjaz: Live Multiplayer Trading Demo",
+  "description": "A high-stakes, 5-minute multiplayer trading simulator for Indian stocks with real-time candlestick charts, admin-driven market scenarios, and live leaderboards.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
